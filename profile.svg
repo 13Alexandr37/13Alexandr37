@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="674" viewBox="0 0 1200 674" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1160" height="634" viewBox="20 20 1160 634" role="img" aria-labelledby="title desc">
 <title id="title">13Alexandr37</title>
 <desc id="desc">Intel Core i5-12400F, NVIDIA GeForce RTX 3060 Ti, 32 GB RAM, Windows 11. iPhone 13 iOS 26.0, Google Pixel 6a Android 13. Kotlin, C++, Rust. OpenAI Codex with GPT-6.3 Astra, high reasoning.</desc>
-<defs><filter id="kotlin-tone" color-interpolation-filters="sRGB"><feFlood flood-color="#312353"/><feComposite in2="SourceAlpha" operator="in"/></filter><filter id="cpp-tone" color-interpolation-filters="sRGB"><feFlood flood-color="#154955"/><feComposite in2="SourceAlpha" operator="in"/></filter><filter id="rust-tone" color-interpolation-filters="sRGB"><feFlood flood-color="#572e16"/><feComposite in2="SourceAlpha" operator="in"/></filter></defs><rect width="1200" height="674" rx="32" fill="#141218"/>
+<defs><filter id="kotlin-tone" color-interpolation-filters="sRGB"><feFlood flood-color="#312353"/><feComposite in2="SourceAlpha" operator="in"/></filter><filter id="cpp-tone" color-interpolation-filters="sRGB"><feFlood flood-color="#154955"/><feComposite in2="SourceAlpha" operator="in"/></filter><filter id="rust-tone" color-interpolation-filters="sRGB"><feFlood flood-color="#572e16"/><feComposite in2="SourceAlpha" operator="in"/></filter></defs>
 <g font-family="Roboto, 'Helvetica Neue', Arial, sans-serif">
 <!-- identity -->
 <path d="M56 20H740Q770 20 770 50V168Q770 198 740 198H56Q20 198 20 162V56Q20 20 56 20Z" fill="#d0bcff"/>
